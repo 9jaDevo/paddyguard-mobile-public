@@ -1,0 +1,55 @@
+{
+  "_note": "Short crop descriptions for the About screen. General information; verified=false until reviewed with the disease advice.",
+  "crops": [
+    {
+      "id": "paddy",
+      "scientificName": "Oryza sativa",
+      "name": {"en": "Paddy (rice)", "si": "වී", "ta": "நெல்"},
+      "about": {
+        "en": "Sri Lanka's staple food crop, grown in both the Maha and Yala seasons. In Anuradhapura most paddy is grown with tank irrigation.",
+        "si": "ශ්‍රී ලංකාවේ ප්‍රධාන ආහාර බෝගය; මහ සහ යල කන්න දෙකේම වගා කෙරේ. අනුරාධපුරයේ වැඩිපුරම වී වගා කරන්නේ වැව් ජලයෙනි.",
+        "ta": "இலங்கையின் பிரதான உணவுப் பயிர்; பெரும் போகம், சிறு போகம் இரண்டிலும் பயிரிடப்படுகிறது. அனுராதபுரத்தில் பெரும்பாலும் குள நீர்ப்பாசனத்தில் பயிரிடப்படுகிறது."
+      }
+    },
+    {
+      "id": "tomato",
+      "scientificName": "Solanum lycopersicum",
+      "name": {"en": "Tomato", "si": "තක්කාලි", "ta": "தக்காளி"},
+      "about": {
+        "en": "A popular vegetable crop, grown in the dry zone with irrigation and in home gardens.",
+        "si": "ජනප්‍රිය එළවළු බෝගයක්; වියළි කලාපයේ ජල සම්පාදනය යටතේ සහ ගෙවතුවල වගා කෙරේ.",
+        "ta": "பிரபலமான காய்கறிப் பயிர்; உலர் வலயத்தில் நீர்ப்பாசனத்துடனும் வீட்டுத் தோட்டங்களிலும் பயிரிடப்படுகிறது."
+      }
+    },
+    {
+      "id": "maize",
+      "scientificName": "Zea mays",
+      "name": {"en": "Maize (corn)", "si": "බඩ ඉරිඟු", "ta": "சோளம்"},
+      "about": {
+        "en": "A major field crop of the dry zone, grown mostly in the Maha season for food and animal feed.",
+        "si": "වියළි කලාපයේ ප්‍රධාන ක්ෂේත්‍ර බෝගයක්; ආහාර සහ සත්ව ආහාර සඳහා බොහෝ විට මහ කන්නයේ වගා කෙරේ.",
+        "ta": "உலர் வலயத்தின் முக்கிய வயல் பயிர்; உணவுக்கும் கால்நடைத் தீவனத்துக்கும் பெரும்பாலும் பெரும் போகத்தில் பயிரிடப்படுகிறது."
+      }
+    },
+    {
+      "id": "beans",
+      "scientificName": "Phaseolus vulgaris",
+      "name": {"en": "Beans", "si": "බෝංචි", "ta": "பீன்ஸ்"},
+      "about": {
+        "en": "A common vegetable legume, grown in home gardens and fields.",
+        "si": "සුලභ එළවළු රනිල බෝගයක්; ගෙවතු සහ කෙත්වල වගා කෙරේ.",
+        "ta": "பொதுவான காய்கறி அவரைப் பயிர்; வீட்டுத் தோட்டங்களிலும் வயல்களிலும் பயிரிடப்படுகிறது."
+      }
+    },
+    {
+      "id": "chili",
+      "scientificName": "Capsicum annuum",
+      "name": {"en": "Chili", "si": "මිරිස්", "ta": "மிளகாய்"},
+      "about": {
+        "en": "An important spice crop of the dry zone.",
+        "si": "වියළි කලාපයේ වැදගත් කුළුබඩු බෝගයකි.",
+        "ta": "உலர் வலயத்தின் முக்கியமான சுவையூட்டும் பயிர்."
+      }
+    }
+  ]
+}

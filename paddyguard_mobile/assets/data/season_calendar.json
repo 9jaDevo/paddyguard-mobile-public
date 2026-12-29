@@ -1,0 +1,94 @@
+{
+  "_note": "Paddy season calendar for Anuradhapura District (dry zone). Planting windows and disease-risk weeks are general guidance for a 3.5-month (about 105-day) variety, drawn from DOA / RRDI material. verified=false until an agriculture officer confirms them; the exact Maha and Yala dates are set each season at the local cultivation (kanna) meeting.",
+  "verified": false,
+  "cropDays": 105,
+  "seasons": [
+    {
+      "id": "maha",
+      "name": {"en": "Maha season", "si": "මහ කන්නය", "ta": "பெரும் போகம்"},
+      "prepareFrom": "09-15",
+      "plantFrom": "10-15",
+      "plantTo": "11-30"
+    },
+    {
+      "id": "yala",
+      "name": {"en": "Yala season", "si": "යල කන්නය", "ta": "சிறு போகம்"},
+      "prepareFrom": "03-20",
+      "plantFrom": "04-15",
+      "plantTo": "05-31"
+    }
+  ],
+  "stages": [
+    {
+      "id": "establishment", "from": 0, "to": 20,
+      "name": {"en": "Establishment", "si": "පැළ ස්ථාපිත වීම", "ta": "நாற்று நிலைபெறுதல்"},
+      "tip": {
+        "en": "Keep a thin layer of water and fill gaps where seedlings died.",
+        "si": "තුනී ජල තට්ටුවක් තබා, මැරුණු පැළ තිබූ තැන් පුරවන්න.",
+        "ta": "மெல்லிய நீர் மட்டத்தை வைத்து, இறந்த நாற்றுகளின் இடங்களை நிரப்பவும்."
+      }
+    },
+    {
+      "id": "tillering", "from": 21, "to": 45,
+      "name": {"en": "Tillering", "si": "පඳුරු දැමීම", "ta": "தூர் கட்டுதல்"},
+      "tip": {
+        "en": "Apply the recommended urea dose, not more. Control weeds.",
+        "si": "නිර්දේශිත යූරියා ප්‍රමාණය පමණක් යොදන්න. වල් පැළෑටි පාලනය කරන්න.",
+        "ta": "பரிந்துரைக்கப்பட்ட யூரியா அளவை மட்டும் இடவும். களைகளைக் கட்டுப்படுத்தவும்."
+      }
+    },
+    {
+      "id": "panicle", "from": 46, "to": 65,
+      "name": {"en": "Panicle forming", "si": "කරල් හට ගැනීම", "ta": "கதிர் உருவாதல்"},
+      "tip": {
+        "en": "Keep water in the field. Do not let the soil dry out.",
+        "si": "කුඹුරේ ජලය තබා ගන්න. පස වියළීමට ඉඩ නොදෙන්න.",
+        "ta": "வயலில் நீரை வைத்திருக்கவும். மண் காய விடாதீர்கள்."
+      }
+    },
+    {
+      "id": "flowering", "from": 66, "to": 80,
+      "name": {"en": "Flowering", "si": "මල් පිපීම", "ta": "பூக்கும் பருவம்"},
+      "tip": {
+        "en": "Avoid spraying in the morning, when the flowers are open.",
+        "si": "මල් පිපී ඇති උදෑසන වේලාවේ ඉසීමෙන් වළකින්න.",
+        "ta": "பூக்கள் திறந்திருக்கும் காலை நேரத்தில் தெளிப்பதைத் தவிர்க்கவும்."
+      }
+    },
+    {
+      "id": "ripening", "from": 81, "to": 105,
+      "name": {"en": "Ripening", "si": "ඉදීම", "ta": "முதிர்தல்"},
+      "tip": {
+        "en": "Drain the field about two weeks before harvest.",
+        "si": "අස්වනු නෙළීමට සති දෙකකට පමණ පෙර කුඹුරෙන් ජලය ඉවත් කරන්න.",
+        "ta": "அறுவடைக்கு சுமார் இரண்டு வாரங்களுக்கு முன் வயலில் இருந்து நீரை வடிக்கவும்."
+      }
+    }
+  ],
+  "risks": [
+    {
+      "disease": "rice_blast", "from": 21, "to": 50,
+      "check": {
+        "en": "Look for diamond-shaped spots with grey centres and brown edges on the leaves.",
+        "si": "කොළ මත අළු මැදක් සහ දුඹුරු දාරයක් සහිත දියමන්ති හැඩැති ලප තිබේදැයි බලන්න.",
+        "ta": "இலைகளில் சாம்பல் மையமும் பழுப்பு விளிம்பும் கொண்ட வைர வடிவப் புள்ளிகள் உள்ளனவா எனப் பாருங்கள்."
+      }
+    },
+    {
+      "disease": "rice_bacterial_leaf_blight", "from": 30, "to": 75,
+      "check": {
+        "en": "After heavy rain or wind, look for yellow stripes with wavy edges starting at the leaf tips.",
+        "si": "තද වැසි හෝ සුළඟකින් පසු, කොළ අගින් පටන් ගන්නා රැලි දාර සහිත කහ ඉරි තිබේදැයි බලන්න.",
+        "ta": "கனமழை அல்லது காற்றுக்குப் பின், இலை நுனியிலிருந்து தொடங்கும் அலை விளிம்புடைய மஞ்சள் கோடுகள் உள்ளனவா எனப் பாருங்கள்."
+      }
+    },
+    {
+      "disease": "rice_blast", "from": 60, "to": 80,
+      "check": {
+        "en": "Check the neck of the panicles. A black, broken neck means neck blast.",
+        "si": "කරල් බෙල්ල පරීක්ෂා කරන්න. කළු පැහැ වී කැඩුණු බෙල්ලක් යනු බෙල්ල පාලුවයි.",
+        "ta": "கதிரின் கழுத்தைச் சரிபாருங்கள். கறுத்து உடைந்த கழுத்து என்றால் கழுத்துக் குலை நோய்."
+      }
+    }
+  ]
+}

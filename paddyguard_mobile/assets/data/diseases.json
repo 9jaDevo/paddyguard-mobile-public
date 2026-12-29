@@ -1,0 +1,1029 @@
+{
+ "_note": "Advice revised 2026-11-25 against DOA Sri Lanka sources (RRDI and HORDI disease pages, DOA Pesticide Recommendations 2019); see docs/ADVICE_SOURCES.md. Every entry keeps verified=false until an agriculture officer signs the checklist there. Sinhala and Tamil text needs native-speaker and agronomist review. Every line of assets/models/labels.txt must have an entry here. rice_sheath_rot, chili_anthracnose and chili_healthy are kept for a future model but are not in the current labels.txt (no public training data).",
+ "diseases": [
+  {
+   "id": "rice_blast",
+   "crop": "paddy",
+   "scientificName": "Magnaporthe oryzae",
+   "verified": false,
+   "name": {
+    "en": "Rice blast",
+    "si": "වී කොළ පාලුව (බ්ලාස්ට්)",
+    "ta": "நெல் குலை நோய் (பிளாஸ்ட்)"
+   },
+   "symptoms": {
+    "en": [
+     "Diamond- or spindle-shaped spots with grey centres and brown edges on leaves.",
+     "Spots join together and whole leaves dry out.",
+     "Neck of the panicle turns black and breaks (neck blast)."
+    ],
+    "si": [
+     "කොළ මත අළු පැහැති මැදක් සහ දුඹුරු දාරයක් සහිත දියමන්ති හැඩැති ලප.",
+     "ලප එකට එකතු වී මුළු කොළයම වියළී යයි.",
+     "කරල් බෙල්ල කළු පැහැ වී කැඩී යයි (බෙල්ල පාලුව)."
+    ],
+    "ta": [
+     "இலைகளில் சாம்பல் நிற மையமும் பழுப்பு விளிம்பும் கொண்ட வைர வடிவப் புள்ளிகள்.",
+     "புள்ளிகள் ஒன்றிணைந்து முழு இலையும் காய்ந்துவிடும்.",
+     "கதிரின் கழுத்து கறுத்து உடைந்துவிடும் (கழுத்துக் குலை நோய்)."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Do not add extra urea. Apply only the recommended dose, or follow the leaf colour chart.",
+     "Report the outbreak to your Agrarian Service Centre."
+    ],
+    "si": [
+     "අමතර යූරියා නොයොදන්න. නිර්දේශිත ප්‍රමාණය පමණක් හෝ කොළ වර්ණ සටහන අනුව යොදන්න.",
+     "රෝගය පැතිරීම ගැන ඔබේ ගොවිජන සේවා මධ්‍යස්ථානයට දන්වන්න."
+    ],
+    "ta": [
+     "கூடுதல் யூரியா இட வேண்டாம். பரிந்துரைக்கப்பட்ட அளவை மட்டும் அல்லது இலை வர்ண அட்டையின்படி இடவும்.",
+     "நோய்ப் பரவலை உங்கள் கமநல சேவை நிலையத்திற்குத் தெரிவிக்கவும்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "If the disease spreads quickly, spray a DOA-recommended blast fungicide (for example, tricyclazole). Follow the product label."
+    ],
+    "si": [
+     "රෝගය ඉක්මනින් පැතිරේ නම්, කෘෂිකර්ම දෙපාර්තමේන්තුව නිර්දේශ කළ දිලීර නාශකයක් (උදා: ට්‍රයිසයික්ලසෝල්) ඉසින්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "நோய் வேகமாகப் பரவினால், விவசாயத் திணைக்களம் பரிந்துரைத்த பூஞ்சைக்கொல்லியை (உதா: டிரைசைக்ளசோல்) தெளிக்கவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Use blast-resistant varieties (for example Bg 403, Bg 406, Bg 366, Bg 359, Bw 361, Bg 250) and certified seed paddy.",
+     "Apply nitrogen in split doses, not all at once.",
+     "Do not put straw from infected plants back into the field. Control weeds.",
+     "Add burnt paddy husk (250 kg per acre) to the soil when preparing the land."
+    ],
+    "si": [
+     "පාලුවට ඔරොත්තු දෙන ප්‍රභේද (උදා: Bg 403, Bg 406, Bg 366, Bg 359, Bw 361, Bg 250) සහ සහතික කළ බිත්තර වී භාවිත කරන්න.",
+     "නයිට්‍රජන් එකවර නොව කොටස් වශයෙන් යොදන්න.",
+     "ආසාදිත පැළවල පිදුරු නැවත කුඹුරට එක් නොකරන්න. වල් පැළෑටි පාලනය කරන්න.",
+     "බිම් සකස් කරන විට පිළිස්සූ වී දහයියා (අක්කරයකට කි.ග්‍රෑ. 250) පසට එක් කරන්න."
+    ],
+    "ta": [
+     "குலை நோய்க்கு எதிர்ப்புத் திறன் கொண்ட இனங்களையும் (உதா: Bg 403, Bg 406, Bg 366, Bg 359, Bw 361, Bg 250) சான்றிதழ் பெற்ற விதை நெல்லையும் பயன்படுத்தவும்.",
+     "நைதரசனை ஒரே தடவையில் அல்லாமல் பிரித்து இடவும்.",
+     "நோயுற்ற தாவரங்களின் வைக்கோலை மீண்டும் வயலில் இட வேண்டாம். களைகளைக் கட்டுப்படுத்தவும்.",
+     "நிலத்தைத் தயார்செய்யும்போது எரித்த நெல் உமியை (ஏக்கருக்கு 250 கி.கி.) மண்ணில் சேர்க்கவும்."
+    ]
+   }
+  },
+  {
+   "id": "rice_bacterial_leaf_blight",
+   "crop": "paddy",
+   "scientificName": "Xanthomonas oryzae pv. oryzae",
+   "verified": false,
+   "name": {
+    "en": "Bacterial leaf blight",
+    "si": "බැක්ටීරියා කොළ අංගමාරය",
+    "ta": "பாக்டீரியா இலைக் கருகல் நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Yellow to straw-coloured stripes starting from the leaf tip and edges.",
+     "Leaves dry from the tip downwards with wavy edges.",
+     "Milky drops of bacterial ooze on leaves in the morning."
+    ],
+    "si": [
+     "කොළ අග සහ දාරවලින් ආරම්භ වන කහ සිට පිදුරු පැහැති ඉරි.",
+     "රැලි සහිත දාර සමඟ කොළ අගේ සිට පහළට වියළී යයි.",
+     "උදෑසන කොළ මත කිරි පැහැති බැක්ටීරියා බිංදු."
+    ],
+    "ta": [
+     "இலை நுனியிலிருந்தும் விளிம்புகளிலிருந்தும் தொடங்கும் மஞ்சள் முதல் வைக்கோல் நிறக் கோடுகள்.",
+     "அலை போன்ற விளிம்புகளுடன் இலைகள் நுனியிலிருந்து கீழ்நோக்கிக் காய்ந்துவிடும்.",
+     "காலையில் இலைகளில் பால் போன்ற பாக்டீரியாத் துளிகள்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "There is no effective chemical cure. Do not add extra urea; apply only the recommended dose, or follow the leaf colour chart.",
+     "As soon as you see the disease, stop irrigating and let the field dry. If you cannot empty it, drain it through the ditches.",
+     "Do not let water flow from infected fields into healthy fields.",
+     "Applying potassium fertiliser after the disease appears may help slow its spread."
+    ],
+    "si": [
+     "ඵලදායී රසායනික ප්‍රතිකාරයක් නැත. අමතර යූරියා නොයොදන්න; නිර්දේශිත ප්‍රමාණය පමණක් හෝ කොළ වර්ණ සටහන අනුව යොදන්න.",
+     "රෝගය දුටු වහාම ජල සැපයුම නවතා කුඹුර වියළීමට ඉඩ දෙන්න. සම්පූර්ණයෙන් ජලය ඉවත් කළ නොහැකි නම්, කානු හරහා ජලය බැහැර කරන්න.",
+     "ආසාදිත කුඹුරුවලින් නිරෝගී කුඹුරුවලට ජලය ගලා යාමට ඉඩ නොදෙන්න.",
+     "රෝගය පෙනුණු පසු පොටෑසියම් පොහොර යෙදීම පැතිරීම අඩු කිරීමට උපකාරී විය හැක."
+    ],
+    "ta": [
+     "பயனுள்ள இரசாயன சிகிச்சை இல்லை. கூடுதல் யூரியா இட வேண்டாம்; பரிந்துரைக்கப்பட்ட அளவை மட்டும் அல்லது இலை வர்ண அட்டையின்படி இடவும்.",
+     "நோயைக் கண்டவுடன் நீர்ப்பாசனத்தை நிறுத்தி வயலைக் காய விடவும். முழுமையாக நீரை அகற்ற முடியாவிட்டால், வடிகால்கள் வழியாக நீரை வெளியேற்றவும்.",
+     "நோயுற்ற வயல்களிலிருந்து ஆரோக்கியமான வயல்களுக்கு நீர் பாய விடாதீர்கள்.",
+     "நோய் தோன்றிய பின் பொட்டாசியம் உரம் இடுவது பரவலைக் குறைக்க உதவலாம்."
+    ]
+   },
+   "chemical": {
+    "en": [],
+    "si": [],
+    "ta": []
+   },
+   "prevention": {
+    "en": [
+     "Use resistant varieties recommended for your area.",
+     "Use balanced fertiliser and avoid excess urea.",
+     "Keep bunds and channels free of weeds."
+    ],
+    "si": [
+     "ඔබේ ප්‍රදේශයට නිර්දේශිත ඔරොත්තු දෙන ප්‍රභේද භාවිත කරන්න.",
+     "සමබර පොහොර යොදා, අධික යූරියා යෙදීමෙන් වළකින්න.",
+     "නියර සහ ඇළ මාර්ග වල් පැළෑටිවලින් තොරව තබන්න."
+    ],
+    "ta": [
+     "உங்கள் பகுதிக்குப் பரிந்துரைக்கப்பட்ட எதிர்ப்புத் திறன் கொண்ட இனங்களைப் பயன்படுத்தவும்.",
+     "சமநிலையான உரத்தைப் பயன்படுத்தி, அதிக யூரியாவைத் தவிர்க்கவும்.",
+     "வரம்புகளையும் வாய்க்கால்களையும் களைகளின்றி வைத்திருக்கவும்."
+    ]
+   }
+  },
+  {
+   "id": "rice_brown_spot",
+   "crop": "paddy",
+   "scientificName": "Bipolaris oryzae",
+   "verified": false,
+   "name": {
+    "en": "Brown spot",
+    "si": "දුඹුරු ලප රෝගය",
+    "ta": "பழுப்புப் புள்ளி நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Small oval brown spots with a grey or light centre on the leaves.",
+     "Many spots on a leaf make it dry out from the tip.",
+     "Dark spots on the grain husk; grains may be empty or light."
+    ],
+    "si": [
+     "කොළ මත අළු හෝ ලා පැහැති මැදක් සහිත කුඩා ඕවලාකාර දුඹුරු ලප.",
+     "කොළයක ලප බොහොමයක් ඇති විට එය අගේ සිට වියළී යයි.",
+     "ධාන්‍ය පොත්ත මත තද පැහැති ලප; ඇට බොල් හෝ සැහැල්ලු විය හැක."
+    ],
+    "ta": [
+     "இலைகளில் சாம்பல் அல்லது வெளிர் நிற மையம் கொண்ட சிறிய நீள்வட்டப் பழுப்புப் புள்ளிகள்.",
+     "ஒரு இலையில் பல புள்ளிகள் இருந்தால் அது நுனியிலிருந்து காய்ந்துவிடும்.",
+     "தானிய உமியில் கருமையான புள்ளிகள்; தானியங்கள் பதராக அல்லது இலேசாக இருக்கலாம்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Brown spot is more common in poor soils (low in nutrients, salty, or with iron toxicity). Apply fertiliser as recommended, and add organic fertiliser to improve the soil.",
+     "Keep the field water level steady; avoid drought stress.",
+     "Ask your Agrarian Service Centre for advice."
+    ],
+    "si": [
+     "දුඹුරු ලප රෝගය පෝෂක අඩු, ලවණ සහිත හෝ යකඩ විෂ සහිත දුර්වල පස්වල බහුලව ඇති වේ. නිර්දේශිත පරිදි පොහොර යොදා, පස වැඩිදියුණු කිරීමට කාබනික පොහොර එක් කරන්න.",
+     "කුඹුරේ ජල මට්ටම ස්ථාවරව තබන්න; නියඟ ආතතියෙන් වළකින්න.",
+     "උපදෙස් සඳහා ඔබේ ගොවිජන සේවා මධ්‍යස්ථානය අමතන්න."
+    ],
+    "ta": [
+     "பழுப்புப் புள்ளி நோய் ஊட்டச்சத்துக் குறைந்த, உவர்த்தன்மையுள்ள அல்லது இரும்பு நச்சுத்தன்மையுள்ள வளமற்ற மண்ணில் அதிகம் காணப்படும். பரிந்துரைப்படி உரமிட்டு, மண்ணை மேம்படுத்தச் சேதன உரம் சேர்க்கவும்.",
+     "வயலின் நீர் மட்டத்தை நிலையாக வைத்திருக்கவும்; வறட்சி அழுத்தத்தைத் தவிர்க்கவும்.",
+     "ஆலோசனைக்கு உங்கள் கமநல சேவை நிலையத்தை அணுகவும்."
+    ]
+   },
+   "chemical": {
+    "en": [],
+    "si": [],
+    "ta": []
+   },
+   "prevention": {
+    "en": [
+     "Use clean, certified seed paddy.",
+     "Before sowing, soak seed paddy in hot water at 53–54 °C for 10–12 minutes.",
+     "Apply fertiliser based on a soil test or the DOA recommendation.",
+     "Do not put straw from infected plants back into the field.",
+     "Rotate crops and level the land properly."
+    ],
+    "si": [
+     "පිරිසිදු, සහතික කළ බිත්තර වී භාවිත කරන්න.",
+     "වැපිරීමට පෙර බිත්තර වී 53–54 °C උණු වතුරේ මිනිත්තු 10–12ක් පොඟවන්න.",
+     "පස් පරීක්ෂණයක් හෝ කෘෂිකර්ම දෙපාර්තමේන්තු නිර්දේශය අනුව පොහොර යොදන්න.",
+     "ආසාදිත පැළවල පිදුරු නැවත කුඹුරට එක් නොකරන්න.",
+     "බෝග මාරුව අනුගමනය කර, බිම නිසි ලෙස මට්ටම් කරන්න."
+    ],
+    "ta": [
+     "சுத்தமான, சான்றிதழ் பெற்ற விதை நெல்லைப் பயன்படுத்தவும்.",
+     "விதைப்பதற்கு முன் விதை நெல்லை 53–54 °C வெந்நீரில் 10–12 நிமிடங்கள் ஊறவைக்கவும்.",
+     "மண் பரிசோதனை அல்லது விவசாயத் திணைக்களப் பரிந்துரையின் அடிப்படையில் உரமிடவும்.",
+     "நோயுற்ற தாவரங்களின் வைக்கோலை மீண்டும் வயலில் இட வேண்டாம்.",
+     "பயிர்ச் சுழற்சியைப் பின்பற்றி, நிலத்தைச் சரியாகச் சமப்படுத்தவும்."
+    ]
+   }
+  },
+  {
+   "id": "rice_sheath_rot",
+   "crop": "paddy",
+   "scientificName": "Sarocladium oryzae",
+   "verified": false,
+   "name": {
+    "en": "Sheath rot",
+    "si": "කොපු කුණුවීම",
+    "ta": "இலை உறை அழுகல் நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Brown to grey rotting patches on the leaf sheath that covers the young panicle.",
+     "Panicle does not come out fully, or comes out twisted.",
+     "Grains are empty, light or discoloured."
+    ],
+    "si": [
+     "ළපටි කරල ආවරණය කරන කොළ කොපුව මත දුඹුරු සිට අළු පැහැති කුණු වූ ලප.",
+     "කරල සම්පූර්ණයෙන් එළියට නොඑයි, නැතහොත් ඇඹරී එළියට එයි.",
+     "ඇට බොල්, සැහැල්ලු හෝ අවපැහැ වී ඇත."
+    ],
+    "ta": [
+     "இளம் கதிரை மூடியுள்ள இலை உறையில் பழுப்பு முதல் சாம்பல் நிற அழுகல் திட்டுகள்.",
+     "கதிர் முழுமையாக வெளிவராது அல்லது முறுக்கிக்கொண்டு வெளிவரும்.",
+     "தானியங்கள் பதராக, இலேசாக அல்லது நிறம் மாறியிருக்கும்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Avoid excess nitrogen fertiliser.",
+     "Ask your Agrarian Service Centre for advice."
+    ],
+    "si": [
+     "අධික නයිට්‍රජන් පොහොර යෙදීමෙන් වළකින්න.",
+     "උපදෙස් සඳහා ඔබේ ගොවිජන සේවා මධ්‍යස්ථානය අමතන්න."
+    ],
+    "ta": [
+     "அதிக நைதரசன் உரத்தைத் தவிர்க்கவும்.",
+     "ஆலோசனைக்கு உங்கள் கமநல சேவை நிலையத்தை அணுகவும்."
+    ]
+   },
+   "chemical": {
+    "en": [],
+    "si": [],
+    "ta": []
+   },
+   "prevention": {
+    "en": [
+     "Use clean, certified seed paddy.",
+     "Control sheath mites.",
+     "Do not put straw from infected plants back into the field."
+    ],
+    "si": [
+     "පිරිසිදු, සහතික කළ බිත්තර වී භාවිත කරන්න.",
+     "කොපු මයිටාවන් පාලනය කරන්න.",
+     "ආසාදිත පැළවල පිදුරු නැවත කුඹුරට එක් නොකරන්න."
+    ],
+    "ta": [
+     "சுத்தமான, சான்றிதழ் பெற்ற விதை நெல்லைப் பயன்படுத்தவும்.",
+     "இலை உறைச் சிற்றுண்ணிகளைக் கட்டுப்படுத்தவும்.",
+     "நோயுற்ற தாவரங்களின் வைக்கோலை மீண்டும் வயலில் இட வேண்டாம்."
+    ]
+   }
+  },
+  {
+   "id": "tomato_late_blight",
+   "crop": "tomato",
+   "scientificName": "Phytophthora infestans",
+   "verified": false,
+   "name": {
+    "en": "Tomato late blight",
+    "si": "තක්කාලි පසු අංගමාරය",
+    "ta": "தக்காளி பிந்திய வெளிறல் நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Large dark, water-soaked patches on leaves, often starting at the edges.",
+     "White fungal growth under the leaves in wet weather.",
+     "Firm brown patches on the fruit."
+    ],
+    "si": [
+     "කොළ මත, බොහෝ විට දාරවලින් ආරම්භ වන විශාල තද පැහැති, ජලයෙන් පෙඟුණු ලප.",
+     "තෙත් කාලගුණයේදී කොළ යට සුදු පැහැති දිලීර වර්ධනය.",
+     "ගෙඩි මත තද දුඹුරු ලප."
+    ],
+    "ta": [
+     "இலைகளில், பெரும்பாலும் விளிம்புகளில் தொடங்கும் பெரிய கருமையான, நீர் ஊறிய திட்டுகள்.",
+     "ஈரமான காலநிலையில் இலைகளின் அடியில் வெள்ளைப் பூஞ்சை வளர்ச்சி.",
+     "பழங்களில் கடினமான பழுப்புத் திட்டுகள்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Remove and destroy infected leaves and plants immediately. Do not compost them.",
+     "Avoid watering the leaves; water at the base of the plant.",
+     "Act quickly: this disease spreads within days in wet weather."
+    ],
+    "si": [
+     "ආසාදිත කොළ සහ පැළ වහාම ඉවත් කර විනාශ කරන්න. ඒවා කොම්පෝස්ට් නොකරන්න.",
+     "කොළවලට ජලය දැමීමෙන් වළකින්න; පැළයේ මුලට ජලය දමන්න.",
+     "ඉක්මනින් ක්‍රියා කරන්න: තෙත් කාලගුණයේදී මෙම රෝගය දින කිහිපයකින් පැතිරේ."
+    ],
+    "ta": [
+     "நோயுற்ற இலைகளையும் செடிகளையும் உடனடியாக அகற்றி அழிக்கவும். அவற்றைக் கூட்டுரமாக்க வேண்டாம்.",
+     "இலைகளில் நீர் ஊற்றுவதைத் தவிர்க்கவும்; செடியின் அடியில் நீர் ஊற்றவும்.",
+     "விரைவாகச் செயல்படவும்: ஈரமான காலநிலையில் இந்நோய் சில நாட்களில் பரவும்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "At the first symptoms, spray a DOA-recommended fungicide (for example, mancozeb). Follow the product label."
+    ],
+    "si": [
+     "මුල් රෝග ලක්ෂණ පෙනෙන විටම කෘෂිකර්ම දෙපාර්තමේන්තුව නිර්දේශ කළ දිලීර නාශකයක් (උදා: මැන්කොසෙබ්) ඉසින්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "முதல் அறிகுறிகள் தென்பட்டவுடன் விவசாயத் திணைக்களம் பரிந்துரைத்த பூஞ்சைக்கொல்லியை (உதா: மன்கோசெப்) தெளிக்கவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Space plants well and stake them so air can move.",
+     "Do not plant tomato after potato or tomato in the same land.",
+     "Check plants often during cool, wet weather."
+    ],
+    "si": [
+     "වාතය ගමන් කිරීමට පැළ අතර හොඳ පරතරයක් තබා කූරු ගසන්න.",
+     "එකම ඉඩමේ අර්තාපල් හෝ තක්කාලියෙන් පසු තක්කාලි වගා නොකරන්න.",
+     "සිසිල්, තෙත් කාලගුණයේදී පැළ නිතර පරීක්ෂා කරන්න."
+    ],
+    "ta": [
+     "காற்றோட்டத்திற்காகச் செடிகளுக்கு இடையே போதிய இடைவெளி விட்டுக் கம்பம் நடவும்.",
+     "அதே நிலத்தில் உருளைக்கிழங்கு அல்லது தக்காளிக்குப் பின் தக்காளி பயிரிட வேண்டாம்.",
+     "குளிர்ந்த, ஈரமான காலநிலையில் செடிகளை அடிக்கடி சோதிக்கவும்."
+    ]
+   }
+  },
+  {
+   "id": "tomato_leaf_curl_virus",
+   "crop": "tomato",
+   "scientificName": "Tomato yellow leaf curl virus (spread by whitefly)",
+   "verified": false,
+   "name": {
+    "en": "Tomato leaf curl virus",
+    "si": "තක්කාලි කොළ කොඩවීමේ වෛරසය",
+    "ta": "தக்காளி இலைச் சுருள் வைரஸ்"
+   },
+   "symptoms": {
+    "en": [
+     "Young leaves curl upwards and become small and yellow at the edges.",
+     "Plants are stunted and bushy.",
+     "Few flowers and very few fruits."
+    ],
+    "si": [
+     "ළපටි කොළ ඉහළට කොඩවී, කුඩා වී දාරවලින් කහ පැහැ වෙයි.",
+     "පැළ වර්ධනය බාල වී පඳුරු ස්වභාවයක් ගනී.",
+     "මල් ස්වල්පයක් සහ ගෙඩි ඉතා ස්වල්පයක්."
+    ],
+    "ta": [
+     "இளம் இலைகள் மேல்நோக்கிச் சுருண்டு, சிறியதாகி, விளிம்புகளில் மஞ்சளாகும்.",
+     "செடிகள் வளர்ச்சி குன்றிப் புதர் போலாகும்.",
+     "குறைவான பூக்களும் மிகக் குறைவான காய்களும்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "There is no cure for the virus. Pull out and destroy infected plants early.",
+     "Control whiteflies, which spread the virus. Yellow sticky traps help; the DOA method is an approved insecticide.",
+     "Ask your Agrarian Service Centre about approved whitefly control."
+    ],
+    "si": [
+     "වෛරසයට ප්‍රතිකාරයක් නැත. ආසාදිත පැළ කලින්ම ගලවා විනාශ කරන්න.",
+     "වෛරසය පතුරුවන සුදු මැස්සන් පාලනය කරන්න. කහ ඇලෙන උගුල් උපකාරී වේ; කෘෂිකර්ම දෙපාර්තමේන්තු ක්‍රමය අනුමත කෘමිනාශකයකි.",
+     "අනුමත සුදු මැසි පාලනය ගැන ඔබේ ගොවිජන සේවා මධ්‍යස්ථානයෙන් විමසන්න."
+    ],
+    "ta": [
+     "இந்த வைரஸுக்குச் சிகிச்சை இல்லை. நோயுற்ற செடிகளை ஆரம்பத்திலேயே பிடுங்கி அழிக்கவும்.",
+     "வைரஸைப் பரப்பும் வெள்ளை ஈக்களைக் கட்டுப்படுத்தவும். மஞ்சள் ஒட்டும் பொறிகள் உதவும்; விவசாயத் திணைக்களத்தின் முறை அங்கீகரிக்கப்பட்ட பூச்சிக்கொல்லியாகும்.",
+     "அங்கீகரிக்கப்பட்ட வெள்ளை ஈக் கட்டுப்பாடு பற்றி உங்கள் கமநல சேவை நிலையத்திடம் கேட்கவும்."
+    ]
+   },
+   "chemical": {
+    "en": [],
+    "si": [],
+    "ta": []
+   },
+   "prevention": {
+    "en": [
+     "Raise seedlings under insect-proof net.",
+     "Use tolerant varieties where available.",
+     "Remove weeds that host whiteflies.",
+     "Use disease-free seed and remove old crop debris."
+    ],
+    "si": [
+     "කෘමි ආරක්ෂිත දැල් යට පැළ ඇති කරන්න.",
+     "ලබා ගත හැකි නම් ඔරොත්තු දෙන ප්‍රභේද භාවිත කරන්න.",
+     "සුදු මැස්සන්ට වාසස්ථාන වන වල් පැළෑටි ඉවත් කරන්න.",
+     "රෝගවලින් තොර බීජ භාවිත කර, පැරණි බෝග අපද්‍රව්‍ය ඉවත් කරන්න."
+    ],
+    "ta": [
+     "பூச்சி புகா வலையின் கீழ் நாற்றுகளை வளர்க்கவும்.",
+     "கிடைக்குமாயின் சகிப்புத்தன்மை கொண்ட இனங்களைப் பயன்படுத்தவும்.",
+     "வெள்ளை ஈக்களுக்கு இருப்பிடமாகும் களைகளை அகற்றவும்.",
+     "நோயற்ற விதைகளைப் பயன்படுத்தி, பழைய பயிர்க் கழிவுகளை அகற்றவும்."
+    ]
+   }
+  },
+  {
+   "id": "chili_anthracnose",
+   "crop": "chili",
+   "scientificName": "Colletotrichum spp.",
+   "verified": false,
+   "name": {
+    "en": "Chili anthracnose",
+    "si": "මිරිස් ඇන්ත්‍රැක්නෝස්",
+    "ta": "மிளகாய் அந்திரக்னோஸ் நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Sunken, round, dark spots on the fruit, often with rings.",
+     "Pink or orange spore masses in the spots in wet weather.",
+     "Small brown spots on leaves; branches may die back from the tip."
+    ],
+    "si": [
+     "ගෙඩි මත, බොහෝ විට වළලු සහිත, ගිලුණු, රවුම්, තද පැහැති ලප.",
+     "තෙත් කාලගුණයේදී ලප තුළ රෝස හෝ තැඹිලි පැහැති බීජාණු.",
+     "කොළ මත කුඩා දුඹුරු ලප; අතු අගේ සිට මැරී යා හැක."
+    ],
+    "ta": [
+     "காய்களில், பெரும்பாலும் வளையங்களுடன், குழிந்த, வட்டமான, கருமையான புள்ளிகள்.",
+     "ஈரமான காலநிலையில் புள்ளிகளில் இளஞ்சிவப்பு அல்லது செம்மஞ்சள் வித்துத் திரள்கள்.",
+     "இலைகளில் சிறிய பழுப்புப் புள்ளிகள்; கிளைகள் நுனியிலிருந்து காய்ந்து போகலாம்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Pick and destroy infected fruits; do not leave them in the field.",
+     "Harvest ripe fruits on time.",
+     "Avoid overhead watering."
+    ],
+    "si": [
+     "ආසාදිත ගෙඩි කඩා විනාශ කරන්න; ඒවා කෙතේ නොතබන්න.",
+     "ඉදුණු ගෙඩි නියමිත වේලාවට අස්වනු නෙළන්න.",
+     "ඉහළින් ජලය ඉසීමෙන් වළකින්න."
+    ],
+    "ta": [
+     "நோயுற்ற காய்களைப் பறித்து அழிக்கவும்; அவற்றை வயலில் விட வேண்டாம்.",
+     "பழுத்த காய்களை உரிய நேரத்தில் அறுவடை செய்யவும்.",
+     "மேலிருந்து நீர் தெளிப்பதைத் தவிர்க்கவும்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "Spray a DOA-recommended fungicide, as advised by your Agrarian Service Centre."
+    ],
+    "si": [
+     "ඔබේ ගොවිජන සේවා මධ්‍යස්ථානයේ උපදෙස් පරිදි, කෘෂිකර්ම දෙපාර්තමේන්තුව නිර්දේශ කළ දිලීර නාශකයක් ඉසින්න."
+    ],
+    "ta": [
+     "உங்கள் கமநல சேவை நிலையத்தின் ஆலோசனைப்படி, விவசாயத் திணைக்களம் பரிந்துரைத்த பூஞ்சைக்கொல்லியைத் தெளிக்கவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Use seed from healthy fruits, or treated certified seed.",
+     "Rotate chili with non-related crops.",
+     "Remove crop debris after harvest."
+    ],
+    "si": [
+     "නිරෝගී ගෙඩිවලින් ලබාගත් බීජ හෝ පිරියම් කළ සහතික බීජ භාවිත කරන්න.",
+     "මිරිස් සමඟ සම්බන්ධ නොවන බෝග මාරුවෙන් වගා කරන්න.",
+     "අස්වැන්නෙන් පසු බෝග අපද්‍රව්‍ය ඉවත් කරන්න."
+    ],
+    "ta": [
+     "ஆரோக்கியமான காய்களிலிருந்து பெற்ற விதைகளை அல்லது பதப்படுத்திய சான்றிதழ் விதைகளைப் பயன்படுத்தவும்.",
+     "மிளகாயுடன் தொடர்பில்லாத பயிர்களைச் சுழற்சி முறையில் பயிரிடவும்.",
+     "அறுவடைக்குப் பின் பயிர்க் கழிவுகளை அகற்றவும்."
+    ]
+   }
+  },
+  {
+   "id": "rice_healthy",
+   "crop": "paddy",
+   "healthy": true,
+   "verified": true,
+   "name": {
+    "en": "Healthy paddy leaf",
+    "si": "නිරෝගී වී කොළය",
+    "ta": "ஆரோக்கியமான நெல் இலை"
+   }
+  },
+  {
+   "id": "tomato_healthy",
+   "crop": "tomato",
+   "healthy": true,
+   "verified": true,
+   "name": {
+    "en": "Healthy tomato leaf",
+    "si": "නිරෝගී තක්කාලි කොළය",
+    "ta": "ஆரோக்கியமான தக்காளி இலை"
+   }
+  },
+  {
+   "id": "chili_healthy",
+   "crop": "chili",
+   "healthy": true,
+   "verified": true,
+   "name": {
+    "en": "Healthy chili leaf",
+    "si": "නිරෝගී මිරිස් කොළය",
+    "ta": "ஆரோக்கியமான மிளகாய் இலை"
+   }
+  },
+  {
+   "id": "rice_dead_heart",
+   "crop": "paddy",
+   "cause": "insect",
+   "scientificName": "Scirpophaga incertulas (yellow stem borer)",
+   "verified": false,
+   "name": {
+    "en": "Stem borer damage (dead heart)",
+    "si": "කඳ පණුවා හානිය (මැද කොළය මැරීම)",
+    "ta": "தண்டுத் துளைப்பான் சேதம் (நடுக்குருத்து காய்தல்)"
+   },
+   "symptoms": {
+    "en": [
+     "The centre shoot of young plants dries and turns brown (\"dead heart\"). It pulls out easily.",
+     "In older plants the panicle turns white and stays empty (\"white head\").",
+     "The stem is hollow inside, and plants may break and fall over."
+    ],
+    "si": [
+     "ළපටි පැළවල මැද දල්ල වියළී දුඹුරු පැහැ වේ (\"මැද කොළය මැරීම\"). එය පහසුවෙන් ඇදී එයි.",
+     "වැඩුණු පැළවල කරල සුදු පැහැ වී හිස්ව පවතී (\"සුදු කරල\").",
+     "කඳ ඇතුළත කුහරයක් වන අතර, පැළ කැඩී වැටිය හැක."
+    ],
+    "ta": [
+     "இளம் பயிர்களின் நடுக்குருத்து காய்ந்து பழுப்பாகும் (\"நடுக்குருத்து காய்தல்\"). அது எளிதாகப் பிடுங்கி வரும்.",
+     "முதிர்ந்த பயிர்களில் கதிர் வெண்மையாகி மணிகள் இல்லாமல் இருக்கும் (\"வெண்கதிர்\").",
+     "தண்டு உள்ளே குழிவாக இருக்கும்; பயிர்கள் உடைந்து சாயலாம்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Pull out and destroy shoots with dead hearts.",
+     "If many plants are affected, report it to your Agrarian Service Centre before using any insecticide."
+    ],
+    "si": [
+     "මැද කොළය මැරුණු දළු ගලවා විනාශ කරන්න.",
+     "පැළ රාශියකට හානි වී ඇත්නම්, කිසියම් කෘමිනාශකයක් භාවිත කිරීමට පෙර ඔබේ ගොවිජන සේවා මධ්‍යස්ථානයට දන්වන්න."
+    ],
+    "ta": [
+     "நடுக்குருத்து காய்ந்த தூர்களைப் பிடுங்கி அழிக்கவும்.",
+     "பல பயிர்கள் பாதிக்கப்பட்டிருந்தால், எந்தப் பூச்சிக்கொல்லியையும் பயன்படுத்தும் முன் உங்கள் கமநல சேவை நிலையத்திற்குத் தெரிவிக்கவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Prepare the land well after harvest to destroy stubble and plant debris.",
+     "Keep the field and bunds free of weeds.",
+     "Cut off the tips of the seedlings before transplanting, to remove egg masses.",
+     "Harvest close to the ground so fewer caterpillars stay in the stubble."
+    ],
+    "si": [
+     "අස්වැන්නෙන් පසු ඉපනැලි සහ ශාක කොටස් විනාශ වන සේ බිම හොඳින් සකස් කරන්න.",
+     "කුඹුර සහ නියර වල් පැළෑටිවලින් තොරව තබා ගන්න.",
+     "පැළ සිටුවීමට පෙර, බිත්තර ගොනු ඉවත් කිරීමට පැළවල අග කපා දමන්න.",
+     "ඉපනැල්ලේ ඉතිරි වන දළඹුවන් අඩු කිරීමට, පොළොවට ළඟින් අස්වනු නෙළන්න."
+    ],
+    "ta": [
+     "அறுவடைக்குப் பின் அடிக்கட்டைகளும் பயிர்க் கழிவுகளும் அழியும்படி நிலத்தை நன்கு தயார் செய்யவும்.",
+     "வயலையும் வரப்புகளையும் களைகளின்றி வைத்திருக்கவும்.",
+     "நடவுக்கு முன், முட்டைக் குவியல்களை அகற்ற நாற்றுகளின் நுனிகளை வெட்டவும்.",
+     "அடிக்கட்டைகளில் குறைவான புழுக்கள் தங்கும்படி தரையை ஒட்டி அறுவடை செய்யவும்."
+    ]
+   }
+  },
+  {
+   "id": "rice_hispa",
+   "crop": "paddy",
+   "cause": "insect",
+   "scientificName": "Dicladispa armigera",
+   "verified": false,
+   "name": {
+    "en": "Rice hispa (insect damage)",
+    "si": "වී හිස්පා කෘමි හානිය",
+    "ta": "நெல் ஹிஸ்பா வண்டு சேதம்"
+   },
+   "symptoms": {
+    "en": [
+     "White streaks along the leaf where the beetles scrape off the green surface.",
+     "Pale blisters near the leaf tips: the young insects live inside the leaf (hold it up to the light to see them).",
+     "Small blue-black beetles, about 5 mm long, covered in short spines.",
+     "In bad attacks the leaves turn white and die, and the field looks burnt."
+    ],
+    "si": [
+     "කුරුමිණියන් කොළයේ කොළ පැහැති මතුපිට සූරා කෑ තැන්වල කොළය දිගේ සුදු ඉරි.",
+     "කොළ අග ආසන්නයේ සුදුමැලි බිබිලි: ළපටි කෘමීන් කොළය ඇතුළත ජීවත් වේ (ඔවුන් දැකීමට කොළය එළියට අල්ලන්න).",
+     "කෙටි කටුවලින් වැසුණු, මි.මී. 5ක් පමණ දිග කුඩා නිල්-කළු කුරුමිණියන්.",
+     "දැඩි හානියකදී කොළ සුදු වී මිය යන අතර, කුඹුර පිළිස්සුණු ලෙස පෙනේ."
+    ],
+    "ta": [
+     "வண்டுகள் இலையின் பச்சை மேற்பரப்பைச் சுரண்டிய இடங்களில் இலையின் நீளவாக்கில் வெள்ளைக் கோடுகள்.",
+     "இலை நுனிகளுக்கு அருகே வெளிறிய கொப்புளங்கள்: இளம் புழுக்கள் இலைக்குள் வாழ்கின்றன (அவற்றைக் காண இலையை வெளிச்சத்தில் பிடிக்கவும்).",
+     "குறுகிய முட்களால் மூடப்பட்ட, சுமார் 5 மி.மீ. நீளமுள்ள சிறிய கருநீல வண்டுகள்.",
+     "கடுமையான தாக்குதலில் இலைகள் வெண்மையாகி இறக்கும்; வயல் கருகியது போலத் தோன்றும்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Pick off the leaf tips that have blisters and destroy them: the young insects are inside.",
+     "Catch the beetles with a sweep net early in the morning, when they move slowly.",
+     "If many plants are affected, report it to your Agrarian Service Centre before using any insecticide."
+    ],
+    "si": [
+     "බිබිලි ඇති කොළ අග කඩා විනාශ කරන්න: ළපටි කෘමීන් ඒවා ඇතුළත සිටී.",
+     "කුරුමිණියන් සෙමින් චලනය වන උදෑසනම, දැලකින් ඔවුන් අල්ලා ගන්න.",
+     "පැළ රාශියකට හානි වී ඇත්නම්, කිසියම් කෘමිනාශකයක් භාවිත කිරීමට පෙර ඔබේ ගොවිජන සේවා මධ්‍යස්ථානයට දන්වන්න."
+    ],
+    "ta": [
+     "கொப்புளங்கள் உள்ள இலை நுனிகளைக் கிள்ளி அழிக்கவும்: இளம் புழுக்கள் அவற்றுக்குள் இருக்கின்றன.",
+     "வண்டுகள் மெதுவாக நகரும் அதிகாலையில், வலையால் அவற்றைப் பிடிக்கவும்.",
+     "பல பயிர்கள் பாதிக்கப்பட்டிருந்தால், எந்தப் பூச்சிக்கொல்லியையும் பயன்படுத்தும் முன் உங்கள் கமநல சேவை நிலையத்திற்குத் தெரிவிக்கவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Cut off the tips of the seedlings before transplanting, to remove the eggs.",
+     "Remove grasses in and around the field, also between seasons.",
+     "Do not use more nitrogen (urea) than recommended: dense, heavily fertilised crops are attacked more.",
+     "Check the nursery and young plants every week."
+    ],
+    "si": [
+     "පැළ සිටුවීමට පෙර, බිත්තර ඉවත් කිරීමට පැළවල අග කපා දමන්න.",
+     "කන්න අතර කාලයේදීත්, කුඹුර තුළ සහ අවට තණකොළ ඉවත් කරන්න.",
+     "නිර්දේශිත ප්‍රමාණයට වඩා නයිට්‍රජන් (යූරියා) නොයොදන්න: ඝන, අධික පොහොර යෙදූ වගාවලට වැඩිපුර හානි වේ.",
+     "තවාන සහ ළපටි පැළ සෑම සතියකම පරීක්ෂා කරන්න."
+    ],
+    "ta": [
+     "நடவுக்கு முன், முட்டைகளை அகற்ற நாற்றுகளின் நுனிகளை வெட்டவும்.",
+     "போகங்களுக்கு இடையிலும், வயலிலும் அதைச் சுற்றியும் உள்ள புற்களை அகற்றவும்.",
+     "பரிந்துரைக்கப்பட்டதை விட அதிக நைட்ரஜன் (யூரியா) இடாதீர்கள்: அடர்த்தியான, அதிக உரமிட்ட பயிர்கள் அதிகம் தாக்கப்படுகின்றன.",
+     "நாற்றங்காலையும் இளம் பயிர்களையும் ஒவ்வொரு வாரமும் சரிபார்க்கவும்."
+    ]
+   }
+  },
+  {
+   "id": "maize_gray_leaf_spot",
+   "crop": "maize",
+   "scientificName": "Cercospora zeae-maydis",
+   "verified": false,
+   "name": {
+    "en": "Gray leaf spot",
+    "si": "අළු පැහැති පත්‍ර ලප රෝගය",
+    "ta": "சாம்பல் இலைப்புள்ளி நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Long, narrow, rectangular grey to tan spots between the leaf veins.",
+     "Spots join and whole leaves dry, starting from the lower leaves."
+    ],
+    "si": [
+     "කොළ නහර අතර දිගු, පටු, සෘජුකෝණාස්‍රාකාර අළු හෝ ලා දුඹුරු ලප.",
+     "ලප එකට එකතු වී පහළ කොළවල සිට මුළු කොළයම වියළී යයි."
+    ],
+    "ta": [
+     "இலை நரம்புகளுக்கு இடையே நீண்ட, குறுகிய, செவ்வக வடிவ சாம்பல் அல்லது இளம்பழுப்புப் புள்ளிகள்.",
+     "புள்ளிகள் ஒன்றிணைந்து கீழ் இலைகளிலிருந்து தொடங்கி முழு இலையும் காய்கிறது."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Get the diagnosis confirmed: FCRDI Mahailluppallama gives farmers a free disease diagnosis service.",
+     "Check the field more often in humid weather and after long wet spells: this disease spreads when leaves stay wet."
+    ],
+    "si": [
+     "රෝග විනිශ්චය තහවුරු කර ගන්න: මහඉලුප්පල්ලම FCRDI ආයතනය ගොවීන්ට නොමිලේ රෝග විනිශ්චය සේවාවක් ලබා දෙයි.",
+     "ආර්ද්‍රතාවය වැඩි කාලගුණයේදී සහ දිගු තෙත් කාලවලින් පසු කෙත නිතර පරීක්ෂා කරන්න: කොළ තෙත්ව පවතින විට මෙම රෝගය පැතිරේ."
+    ],
+    "ta": [
+     "நோயை உறுதிப்படுத்துங்கள்: மகா இலுப்பள்ளம FCRDI நிறுவனம் விவசாயிகளுக்கு இலவச நோய் கண்டறிதல் சேவையை வழங்குகிறது.",
+     "ஈரப்பதமான காலநிலையிலும் நீண்ட ஈரமான காலங்களுக்குப் பிறகும் வயலை அடிக்கடி சரிபாருங்கள்: இலைகள் ஈரமாக இருக்கும்போது இந்நோய் பரவும்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "Use a fungicide only if an agriculture officer recommends it. Follow the product label."
+    ],
+    "si": [
+     "කෘෂිකර්ම නිලධාරියෙකු නිර්දේශ කරයි නම් පමණක් දිලීර නාශකයක් භාවිත කරන්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "விவசாய அலுவலர் பரிந்துரைத்தால் மட்டுமே பூஞ்சைக்கொல்லியைப் பயன்படுத்தவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "After harvest, plough the old maize plants into the soil so they rot quickly.",
+     "Next season, grow a different crop in this field instead of maize.",
+     "Use a resistant or recommended hybrid."
+    ],
+    "si": [
+     "අස්වැන්නෙන් පසු, පැරණි බඩ ඉරිඟු පැළ ඉක්මනින් දිරා යන සේ පසට හාන්න.",
+     "ඊළඟ කන්නයේ මෙම කෙතේ බඩ ඉරිඟු වෙනුවට වෙනත් බෝගයක් වගා කරන්න.",
+     "ප්‍රතිරෝධී හෝ නිර්දේශිත දෙමුහුන් ප්‍රභේදයක් භාවිත කරන්න."
+    ],
+    "ta": [
+     "அறுவடைக்குப் பின், பழைய சோளச் செடிகள் விரைவில் மக்கும்படி மண்ணில் உழுது புதைக்கவும்.",
+     "அடுத்த போகத்தில் இந்த வயலில் சோளத்துக்குப் பதிலாக வேறு பயிரைப் பயிரிடவும்.",
+     "எதிர்ப்புத் திறன் கொண்ட அல்லது பரிந்துரைக்கப்பட்ட கலப்பின வகையைப் பயன்படுத்தவும்."
+    ]
+   }
+  },
+  {
+   "id": "maize_common_rust",
+   "crop": "maize",
+   "scientificName": "Puccinia sorghi",
+   "verified": false,
+   "name": {
+    "en": "Common rust",
+    "si": "මලකඩ රෝගය",
+    "ta": "துரு நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Small, raised, powdery reddish-brown spots on both sides of the leaf.",
+     "The powder rubs off on your fingers."
+    ],
+    "si": [
+     "කොළයේ දෙපැත්තේම කුඩා, උස් වූ, කුඩු සහිත රතු-දුඹුරු ලප.",
+     "එම කුඩු ඇඟිලිවල ගෑවේ."
+    ],
+    "ta": [
+     "இலையின் இரு பக்கங்களிலும் சிறிய, புடைத்த, தூள் போன்ற செம்பழுப்புப் புள்ளிகள்.",
+     "அந்தத் தூள் விரல்களில் ஒட்டிக்கொள்ளும்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Get the diagnosis confirmed: FCRDI Mahailluppallama gives farmers a free disease diagnosis service.",
+     "Remove wood sorrel (Oxalis) weeds near the field: the rust also lives on them."
+    ],
+    "si": [
+     "රෝග විනිශ්චය තහවුරු කර ගන්න: මහඉලුප්පල්ලම FCRDI ආයතනය ගොවීන්ට නොමිලේ රෝග විනිශ්චය සේවාවක් ලබා දෙයි.",
+     "කෙත අසල ඇති ඇඹුල් ඇඹිලියා (Oxalis) වල් පැළෑටි ඉවත් කරන්න: මලකඩ දිලීරය ඒවා මතද ජීවත් වේ."
+    ],
+    "ta": [
+     "நோயை உறுதிப்படுத்துங்கள்: மகா இலுப்பள்ளம FCRDI நிறுவனம் விவசாயிகளுக்கு இலவச நோய் கண்டறிதல் சேவையை வழங்குகிறது.",
+     "வயலுக்கு அருகிலுள்ள புளியாரை (Oxalis) களைகளை அகற்றவும்: துரு நோய்க் காளான் அவற்றிலும் வாழ்கிறது."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "Use a fungicide only if an agriculture officer recommends it. Follow the product label."
+    ],
+    "si": [
+     "කෘෂිකර්ම නිලධාරියෙකු නිර්දේශ කරයි නම් පමණක් දිලීර නාශකයක් භාවිත කරන්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "விவசாய அலுவலர் பரிந்துரைத்தால் மட்டுமே பூஞ்சைக்கொல்லியைப் பயன்படுத்தவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "After harvest, collect the crop remains and bury them.",
+     "Use a resistant or recommended hybrid."
+    ],
+    "si": [
+     "අස්වැන්නෙන් පසු, බෝග අපද්‍රව්‍ය එකතු කර වළලන්න.",
+     "ප්‍රතිරෝධී හෝ නිර්දේශිත දෙමුහුන් ප්‍රභේදයක් භාවිත කරන්න."
+    ],
+    "ta": [
+     "அறுவடைக்குப் பின், பயிர்க் கழிவுகளைச் சேகரித்துப் புதைக்கவும்.",
+     "எதிர்ப்புத் திறன் கொண்ட அல்லது பரிந்துரைக்கப்பட்ட கலப்பின வகையைப் பயன்படுத்தவும்."
+    ]
+   }
+  },
+  {
+   "id": "maize_northern_leaf_blight",
+   "crop": "maize",
+   "scientificName": "Exserohilum turcicum",
+   "verified": false,
+   "name": {
+    "en": "Northern leaf blight",
+    "si": "උතුරු පත්‍ර අංගමාරය",
+    "ta": "வடக்கு இலைக் கருகல் நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Long, cigar-shaped grey-green to tan patches on the leaves.",
+     "Patches start on the lower leaves and move upwards."
+    ],
+    "si": [
+     "කොළ මත දිගු, සුරුට්ටු හැඩැති අළු-කොළ හෝ ලා දුඹුරු පැල්ලම්.",
+     "පැල්ලම් පහළ කොළවලින් ඇරඹී ඉහළට පැතිරේ."
+    ],
+    "ta": [
+     "இலைகளில் நீண்ட, சுருட்டு வடிவ சாம்பல்-பச்சை அல்லது இளம்பழுப்புத் திட்டுகள்.",
+     "திட்டுகள் கீழ் இலைகளில் தொடங்கி மேல்நோக்கிப் பரவும்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Get the diagnosis confirmed: FCRDI Mahailluppallama gives farmers a free disease diagnosis service.",
+     "Check the field often from 40 days after sowing, and before tasseling."
+    ],
+    "si": [
+     "රෝග විනිශ්චය තහවුරු කර ගන්න: මහඉලුප්පල්ලම FCRDI ආයතනය ගොවීන්ට නොමිලේ රෝග විනිශ්චය සේවාවක් ලබා දෙයි.",
+     "වැපිරීමෙන් දින 40 සිට, සහ මල් හට ගැනීමට පෙර, කෙත නිතර පරීක්ෂා කරන්න."
+    ],
+    "ta": [
+     "நோயை உறுதிப்படுத்துங்கள்: மகா இலுப்பள்ளம FCRDI நிறுவனம் விவசாயிகளுக்கு இலவச நோய் கண்டறிதல் சேவையை வழங்குகிறது.",
+     "விதைத்த 40 நாட்களிலிருந்தும், ஆண் பூ வெளிவரும் முன்பும் வயலை அடிக்கடி சரிபாருங்கள்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "Use a fungicide only if an agriculture officer recommends it. Follow the product label."
+    ],
+    "si": [
+     "කෘෂිකර්ම නිලධාරියෙකු නිර්දේශ කරයි නම් පමණක් දිලීර නාශකයක් භාවිත කරන්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "விவசாய அலுவலர் பரிந்துரைத்தால் மட்டுமே பூஞ்சைக்கொல்லியைப் பயன்படுத்தவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Rotate maize with paddy or sesame. Do not grow maize after maize.",
+     "Use balanced fertiliser with enough potash, as recommended.",
+     "Use a resistant or recommended hybrid."
+    ],
+    "si": [
+     "බඩ ඉරිඟු වී හෝ තල සමඟ මාරුවෙන් වගා කරන්න. බඩ ඉරිඟුවලින් පසු නැවත බඩ ඉරිඟු වගා නොකරන්න.",
+     "නිර්දේශිත පරිදි ප්‍රමාණවත් පොටෑෂ් සහිත සමබර පොහොර යොදන්න.",
+     "ප්‍රතිරෝධී හෝ නිර්දේශිත දෙමුහුන් ප්‍රභේදයක් භාවිත කරන්න."
+    ],
+    "ta": [
+     "சோளத்தை நெல் அல்லது எள்ளுடன் சுழற்சி முறையில் பயிரிடவும். சோளத்துக்குப் பின் மீண்டும் சோளம் பயிரிடாதீர்கள்.",
+     "பரிந்துரைத்தபடி போதுமான பொட்டாஷ் உடைய சமச்சீர் உரத்தை இடவும்.",
+     "எதிர்ப்புத் திறன் கொண்ட அல்லது பரிந்துரைக்கப்பட்ட கலப்பின வகையைப் பயன்படுத்தவும்."
+    ]
+   }
+  },
+  {
+   "id": "maize_healthy",
+   "crop": "maize",
+   "verified": false,
+   "healthy": true,
+   "name": {
+    "en": "Healthy maize leaf",
+    "si": "නිරෝගී බඩ ඉරිඟු කොළය",
+    "ta": "ஆரோக்கியமான சோள இலை"
+   }
+  },
+  {
+   "id": "bean_angular_leaf_spot",
+   "crop": "beans",
+   "scientificName": "Pseudocercospora griseola",
+   "verified": false,
+   "name": {
+    "en": "Angular leaf spot",
+    "si": "කෝණික පත්‍ර ලප රෝගය",
+    "ta": "கோண இலைப்புள்ளி நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Brown spots with straight edges, limited by the leaf veins (angular shape).",
+     "Spots turn grey with a dark border; leaves may turn yellow and fall."
+    ],
+    "si": [
+     "කොළ නහරවලින් සීමා වූ, සෘජු දාර සහිත දුඹුරු ලප (කෝණික හැඩය).",
+     "ලප තද දාරයක් සහිත අළු පැහැ වේ; කොළ කහ වී වැටිය හැක."
+    ],
+    "ta": [
+     "இலை நரம்புகளால் வரம்பிடப்பட்ட, நேரான விளிம்புகளுடைய பழுப்புப் புள்ளிகள் (கோண வடிவம்).",
+     "புள்ளிகள் கருமையான விளிம்புடன் சாம்பல் நிறமாகும்; இலைகள் மஞ்சளாகி உதிரலாம்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Remove and destroy badly infected leaves.",
+     "Do not walk or work among the plants while they are wet."
+    ],
+    "si": [
+     "දැඩිව ආසාදිත කොළ ඉවත් කර විනාශ කරන්න.",
+     "පැළ තෙත්ව ඇති විට ඒවා අතර ඇවිදීම හෝ වැඩ කිරීම නොකරන්න."
+    ],
+    "ta": [
+     "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்.",
+     "செடிகள் ஈரமாக இருக்கும்போது அவற்றுக்கிடையே நடக்கவோ வேலை செய்யவோ வேண்டாம்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "Use a fungicide only if an agriculture officer recommends it. Follow the product label."
+    ],
+    "si": [
+     "කෘෂිකර්ම නිලධාරියෙකු නිර්දේශ කරයි නම් පමණක් දිලීර නාශකයක් භාවිත කරන්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "விவசாய அலுவலர் பரிந்துரைத்தால் மட்டுமே பூஞ்சைக்கொல்லியைப் பயன்படுத்தவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Rotate with a crop that is not a bean, such as maize, for at least 2 years.",
+     "After harvest, remove the old bean plants or plough them under.",
+     "Use HORDI bean varieties that are moderately resistant to rust and angular leaf spot.",
+     "A double row of maize planted around the beans helped control these diseases in a DOA trial."
+    ],
+    "si": [
+     "අවම වශයෙන් වසර 2ක් බඩ ඉරිඟු වැනි බෝංචි නොවන බෝගයක් සමඟ මාරුවෙන් වගා කරන්න.",
+     "අස්වැන්නෙන් පසු, පැරණි බෝංචි පැළ ඉවත් කරන්න හෝ පසට හාන්න.",
+     "මලකඩ සහ කෝණික පත්‍ර ලප රෝගයට මධ්‍යස්ථ ප්‍රතිරෝධී HORDI බෝංචි ප්‍රභේද භාවිත කරන්න.",
+     "කෘෂිකර්ම දෙපාර්තමේන්තු අත්හදා බැලීමකදී, බෝංචි වටා බඩ ඉරිඟු ද්විත්ව පේළියක් වැවීම මෙම රෝග පාලනයට උදව් විය."
+    ],
+    "ta": [
+     "குறைந்தது 2 ஆண்டுகள் சோளம் போன்ற பீன்ஸ் அல்லாத பயிருடன் சுழற்சி முறையில் பயிரிடவும்.",
+     "அறுவடைக்குப் பின், பழைய பீன்ஸ் செடிகளை அகற்றவும் அல்லது மண்ணில் உழுது புதைக்கவும்.",
+     "துரு, கோண இலைப்புள்ளி நோய்களுக்கு மிதமான எதிர்ப்புத் திறன் கொண்ட HORDI பீன்ஸ் வகைகளைப் பயன்படுத்தவும்.",
+     "விவசாயத் திணைக்கள ஆய்வில், பீன்ஸைச் சுற்றி இரட்டை வரிசை சோளம் நடுவது இந்நோய்களைக் கட்டுப்படுத்த உதவியது."
+    ]
+   }
+  },
+  {
+   "id": "bean_rust",
+   "crop": "beans",
+   "scientificName": "Uromyces appendiculatus",
+   "verified": false,
+   "name": {
+    "en": "Bean rust",
+    "si": "බෝංචි මලකඩ රෝගය",
+    "ta": "பீன்ஸ் துரு நோய்"
+   },
+   "symptoms": {
+    "en": [
+     "Small, raised, reddish-brown powdery spots, mostly under the leaf.",
+     "Spots often have a yellow ring around them."
+    ],
+    "si": [
+     "බොහෝ විට කොළයේ යටි පැත්තේ කුඩා, උස් වූ, රතු-දුඹුරු කුඩු සහිත ලප.",
+     "ලප වටා බොහෝ විට කහ වළල්ලක් ඇත."
+    ],
+    "ta": [
+     "பெரும்பாலும் இலையின் அடிப்பக்கத்தில் சிறிய, புடைத்த, செம்பழுப்புத் தூள் புள்ளிகள்.",
+     "புள்ளிகளைச் சுற்றி பெரும்பாலும் மஞ்சள் வளையம் இருக்கும்."
+    ]
+   },
+   "treatment": {
+    "en": [
+     "Remove and destroy badly infected leaves.",
+     "Check the plants often during flowering and when the first pods form."
+    ],
+    "si": [
+     "දැඩිව ආසාදිත කොළ ඉවත් කර විනාශ කරන්න.",
+     "මල් පිපෙන කාලයේදී සහ පළමු කරල් හට ගන්නා විට පැළ නිතර පරීක්ෂා කරන්න."
+    ],
+    "ta": [
+     "கடுமையாகப் பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்.",
+     "பூக்கும் காலத்திலும் முதல் காய்கள் உருவாகும்போதும் செடிகளை அடிக்கடி சரிபாருங்கள்."
+    ]
+   },
+   "chemical": {
+    "en": [
+     "Use a fungicide only if an agriculture officer recommends it. Follow the product label."
+    ],
+    "si": [
+     "කෘෂිකර්ම නිලධාරියෙකු නිර්දේශ කරයි නම් පමණක් දිලීර නාශකයක් භාවිත කරන්න. නිෂ්පාදනයේ ලේබලයේ උපදෙස් පිළිපදින්න."
+    ],
+    "ta": [
+     "விவசாய அலுவலர் பரிந்துரைத்தால் மட்டுமே பூஞ்சைக்கொல்லியைப் பயன்படுத்தவும். உற்பத்திப் பொருளின் லேபிள் அறிவுறுத்தல்களைப் பின்பற்றவும்."
+    ]
+   },
+   "prevention": {
+    "en": [
+     "Rotate for 2–3 years with cereals such as maize.",
+     "After harvest, plough the old bean plants deep into the soil.",
+     "Pull out beans that grow by themselves outside the season.",
+     "Plant at the recommended time.",
+     "Use HORDI bean varieties that are moderately resistant to rust and angular leaf spot."
+    ],
+    "si": [
+     "වසර 2–3ක් බඩ ඉරිඟු වැනි ධාන්‍ය බෝග සමඟ මාරුවෙන් වගා කරන්න.",
+     "අස්වැන්නෙන් පසු, පැරණි බෝංචි පැළ ගැඹුරට පසට හාන්න.",
+     "කන්නයෙන් පිටත ඉබේ වැවෙන බෝංචි පැළ ගලවා දමන්න.",
+     "නිර්දේශිත කාලයේදී වගා කරන්න.",
+     "මලකඩ සහ කෝණික පත්‍ර ලප රෝගයට මධ්‍යස්ථ ප්‍රතිරෝධී HORDI බෝංචි ප්‍රභේද භාවිත කරන්න."
+    ],
+    "ta": [
+     "2–3 ஆண்டுகள் சோளம் போன்ற தானியப் பயிர்களுடன் சுழற்சி முறையில் பயிரிடவும்.",
+     "அறுவடைக்குப் பின், பழைய பீன்ஸ் செடிகளை ஆழமாக மண்ணில் உழுது புதைக்கவும்.",
+     "போகத்துக்கு வெளியே தானாக வளரும் பீன்ஸ் செடிகளைப் பிடுங்கி எறியுங்கள்.",
+     "பரிந்துரைக்கப்பட்ட காலத்தில் நடவு செய்யவும்.",
+     "துரு, கோண இலைப்புள்ளி நோய்களுக்கு மிதமான எதிர்ப்புத் திறன் கொண்ட HORDI பீன்ஸ் வகைகளைப் பயன்படுத்தவும்."
+    ]
+   }
+  },
+  {
+   "id": "bean_healthy",
+   "crop": "beans",
+   "verified": false,
+   "healthy": true,
+   "name": {
+    "en": "Healthy bean leaf",
+    "si": "නිරෝගී බෝංචි කොළය",
+    "ta": "ஆரோக்கியமான பீன்ஸ் இலை"
+   }
+  }
+ ]
+}

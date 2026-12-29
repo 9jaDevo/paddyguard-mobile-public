@@ -1,0 +1,19 @@
+{
+  "_note": "Fictional offline demo only. No real directory or coordinates.",
+  "centers": [
+    {
+      "id": 1,
+      "code": "DEMO-1",
+      "type": "asc",
+      "name_en": "Example centre (demo)",
+      "name_si": "උදාහරණ මධ්‍යස්ථානය",
+      "name_ta": "மாதிரி நிலையம்",
+      "address": null,
+      "phone": null,
+      "latitude": null,
+      "longitude": null,
+      "approx_location": true,
+      "verified": false
+    }
+  ]
+}

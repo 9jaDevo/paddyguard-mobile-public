@@ -1,0 +1,573 @@
+{
+  "@@locale": "en",
+  "appTitle": "PaddyGuard",
+  "homeGreeting": "Welcome, farmer",
+  "homeSubtitle": "Check your crops and soil, even without internet.",
+  "scanLeafTitle": "Check a leaf",
+  "scanLeafSubtitle": "Photograph a leaf to detect disease",
+  "soilTitle": "Soil check",
+  "soilSubtitle": "Read moisture, pH and temperature",
+  "helpTitle": "Nearest help",
+  "helpSubtitle": "Agrarian Service Centres near you",
+  "settingsTitle": "Settings",
+  "language": "Language",
+  "selectLanguage": "Select language",
+  "takePhoto": "Take photo",
+  "chooseFromGallery": "Choose from gallery",
+  "scanInstructions": "Place one leaf in the middle of the photo, in daylight, and keep the camera steady.",
+  "analyzing": "Analysing the leaf…",
+  "resultTitle": "Result",
+  "confidence": "Confidence: {percent}%",
+  "@confidence": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "lowConfidenceWarning": "The app is not sure about this result. Take another clear photo or show the leaf to an agriculture officer.",
+  "otherPossibilities": "Other possibilities",
+  "symptoms": "Symptoms",
+  "treatment": "What to do",
+  "chemicalControl": "Chemical control",
+  "chemicalWarning": "Always confirm the chemical and dose with your Agrarian Service Centre and follow the label.",
+  "prevention": "Prevention",
+  "healthyMessage": "No disease detected. Keep monitoring your crop.",
+  "modelMissing": "The disease model is not installed yet. Add model.tflite to assets/models.",
+  "unknownClass": "This result has no advice entry yet.",
+  "tryAgain": "Try again",
+  "findHelp": "Find nearest help",
+  "contentNotVerified": "Advice content pending verification against DOA bulletins.",
+  "soilConnect": "Connect soil sensor",
+  "soilScanning": "Searching for the sensor…",
+  "soilConnected": "Sensor connected",
+  "soilDisconnected": "Sensor not connected",
+  "soilNoDevice": "No sensor found. Switch on the PaddyGuard sensor and keep it close to the phone.",
+  "disconnect": "Disconnect",
+  "bluetoothOff": "Bluetooth is off. Please switch it on.",
+  "permissionDenied": "Permission was denied. Allow it in phone settings.",
+  "moisture": "Moisture",
+  "ph": "pH",
+  "temperature": "Temperature",
+  "humidity": "Humidity",
+  "selectCrop": "Crop",
+  "cropPaddy": "Paddy",
+  "cropTomato": "Tomato",
+  "cropChili": "Chili",
+  "cropSuitability": "Crop suitability",
+  "suitable": "Suitable",
+  "marginal": "Marginal",
+  "unsuitable": "Not suitable",
+  "fertiliserGuidance": "Guidance",
+  "adviceAllGood": "Soil conditions are within the normal range for this crop.",
+  "advicePhLow": "Soil is too acidic. Apply dolomite lime as recommended by your Agrarian Service Centre.",
+  "advicePhHigh": "Soil is too alkaline. Add organic matter such as compost or well-decomposed manure.",
+  "adviceMoistureLow": "Soil is too dry. Irrigate before planting or applying fertiliser.",
+  "adviceMoistureHigh": "Soil is too wet. Improve drainage before planting.",
+  "adviceTempHigh": "Soil is very hot. Use mulch and irrigate in the evening.",
+  "adviceTempLow": "Soil is cooler than ideal. Germination may be slow.",
+  "adviceFollowDoa": "Apply fertiliser according to the DOA recommendation for your crop and season.",
+  "soilDisclaimer": "This sensor is a quick field check, not a laboratory soil test. Readings depend on calibration.",
+  "helpPilotNotice": "Pilot coverage: Anuradhapura District only.",
+  "helpSampleNotice": "Locations and phone numbers are still being verified — call before you travel.",
+  "call": "Call",
+  "noPhone": "No phone number",
+  "about": "About",
+  "aboutText": "PaddyGuard Mobile — final year project, Department of Information Systems, Rajarata University of Sri Lanka.",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "navHome": "Home",
+  "navScan": "Scan",
+  "navSoil": "Soil",
+  "navHelp": "Help",
+  "worksOffline": "Works without internet",
+  "heroSubtitle": "Take a clear photo of one leaf. We'll tell you if it is sick and what to do.",
+  "recentChecks": "Recent checks",
+  "seeAll": "See all",
+  "noChecksYet": "No checks yet. Take a photo of a leaf to start.",
+  "diseaseChip": "Disease",
+  "healthyChip": "Healthy",
+  "cameraTitle": "Scan a leaf",
+  "cameraTip": "Fit one leaf inside the frame. Tap the leaf to focus.",
+  "gallery": "Gallery",
+  "tips": "Tips",
+  "photoTipsTitle": "Tips for a good photo",
+  "photoTip1": "Use daylight, not direct sun",
+  "photoTip2": "Fill the frame with one leaf",
+  "photoTip3": "Hold the phone steady",
+  "photoTip4": "Show the spots clearly",
+  "gotIt": "Got it",
+  "cameraUnavailable": "The camera could not be opened. You can still take a photo with your phone's camera app.",
+  "analysingSubtitle": "This takes a few seconds. No internet needed.",
+  "diseaseFound": "Disease found",
+  "howSure": "How sure the app is",
+  "levelHigh": "High",
+  "levelMedium": "Medium",
+  "levelLow": "Low",
+  "whatToDoNow": "What to do now",
+  "scanAgain": "Scan again",
+  "findHelpShort": "Find help",
+  "close": "Close",
+  "healthyLong": "No disease found. Your plant looks healthy.",
+  "keepHealthy": "Keep it healthy",
+  "healthyTip1": "Check your field every week",
+  "healthyTip2": "Keep the water level steady",
+  "healthyTip3": "Use balanced fertiliser",
+  "otherResults": "Other possible results",
+  "aboutTitle": "About PaddyGuard",
+  "appVersion": "Version 1.0 · Final year project",
+  "soilConnectHint": "Turn on your PaddyGuard sensor and keep it near the phone.",
+  "soilEmpty": "Connect the sensor to see moisture, pH, temperature and humidity.",
+  "soilLive": "Live readings",
+  "cropQuestion": "Which crop is in this field?",
+  "statusGood": "Good",
+  "statusLow": "Low",
+  "statusHigh": "High",
+  "statusAcidic": "Acidic",
+  "statusAlkaline": "Alkaline",
+  "forPaddy": "For paddy",
+  "forTomato": "For tomato",
+  "forChili": "For chili",
+  "suitabilityGood": "Good — ready to plant",
+  "suitabilityFair": "Fair — needs care",
+  "suitabilityPoor": "Poor — fix before planting",
+  "scalePoor": "Poor",
+  "scaleFair": "Fair",
+  "scaleGood": "Good",
+  "seeWhatToDo": "See what to do",
+  "pilotArea": "Pilot area: Anuradhapura",
+  "filterAll": "All",
+  "filterCentres": "Service centres",
+  "filterDoa": "Agriculture Dept.",
+  "filterDealers": "Dealers",
+  "kindAsc": "Agrarian Service Centre",
+  "kindDoa": "Agriculture Dept. office",
+  "kindDealer": "Agro dealer",
+  "callTitle": "Call this centre?",
+  "callBody": "Your phone will open the dialler.",
+  "cancel": "Cancel",
+  "callAction": "Call",
+  "directions": "Directions",
+  "directionsTitle": "Get directions?",
+  "directionsBody": "This will open Google Maps.",
+  "openAction": "Open",
+  "noCentres": "No places in this group yet.",
+  "continueLabel": "Continue",
+  "changeLaterHint": "You can change this later in Settings",
+  "back": "Back",
+  "takePhotoFallback": "Open phone camera",
+  "confidenceValue": "{percent}% · {level}",
+  "@confidenceValue": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "approxLocation": "Approximate location",
+  "noMapLocation": "Not on the map yet",
+  "nearestToYou": "Nearest to you",
+  "findingLocation": "Finding your location…",
+  "locationOffMsg": "Turn on location (GPS) to see the nearest centre.",
+  "locationDeniedMsg": "Allow location access to see the nearest centre.",
+  "locationFailedMsg": "Could not find your location.",
+  "turnOnLocation": "Turn on",
+  "allowLocation": "Allow",
+  "openSettings": "Open settings",
+  "outsideDistrict": "You seem to be outside Anuradhapura District. Distances are from where you are now.",
+  "myLocation": "My location",
+  "distanceKm": "{km} km",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceM": "{m} m",
+  "@distanceM": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "appearance": "Appearance",
+  "themePhone": "Phone",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "listen": "Listen",
+  "stopListening": "Stop",
+  "voiceMissingTitle": "Voice not installed",
+  "voiceMissingBody": "This phone has no {language} voice yet. Open Settings → Text-to-speech, choose Google, and download the {language} voice.",
+  "@voiceMissingBody": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "seasonTitle": "This season",
+  "seasonCalendar": "Season calendar",
+  "setPlantingDate": "Set planting date",
+  "changePlantingDate": "Change planting date",
+  "clearPlantingDate": "Clear",
+  "plantedOn": "Planted on {date}",
+  "@plantedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "weekStage": "Week {week} · {stage}",
+  "@weekStage": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      },
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "checkFieldThisWeek": "Check your field this week",
+  "watchFor": "Watch for {disease}",
+  "@watchFor": {
+    "placeholders": {
+      "disease": {
+        "type": "String"
+      }
+    }
+  },
+  "noRiskThisWeek": "No major disease risk this week.",
+  "seasonPlantingNow": "{season} planting time ({from} – {to}).",
+  "@seasonPlantingNow": {
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "seasonPrepare": "{season} planting starts {from}. Get your land ready.",
+  "@seasonPrepare": {
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "seasonNext": "Next: {season} planting from {from}.",
+  "@seasonNext": {
+    "placeholders": {
+      "season": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "setDateHint": "Set the date you planted to get weekly field checks.",
+  "harvestTime": "Harvest time. Set a new planting date next season.",
+  "plantingTimeTitle": "Planting time is coming",
+  "cropStages": "Crop stages",
+  "daysRange": "Days {from}–{to}",
+  "@daysRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "plantingWindow": "Planting: {from} – {to}",
+  "@plantingWindow": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentPlan": "Treatment plan",
+  "treatmentPlanHint": "A checklist for the next two weeks, with a reminder on each day to act.",
+  "startTreatment": "Start treatment plan",
+  "openPlan": "Open plan",
+  "stepsDone": "{done} of {total} done",
+  "@stepsDone": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentDayLabel": "Day {day} · {date}",
+  "@treatmentDayLabel": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "today": "Today",
+  "due": "Due",
+  "stepChemical": "Only if the disease is still spreading: {advice}",
+  "@stepChemical": {
+    "placeholders": {
+      "advice": {
+        "type": "String"
+      }
+    }
+  },
+  "stepRecheck": "Check the field again and scan a leaf to compare.",
+  "stepFinal": "Final check: scan again. If the disease is still spreading, contact your Agrarian Service Centre.",
+  "finishPlan": "Finish plan",
+  "stopPlan": "Stop plan",
+  "stopPlanBody": "Stop this plan and its reminders? Ticked steps are kept.",
+  "planFinished": "Finished",
+  "activeTreatments": "Treatments in progress",
+  "nextStepOn": "Next: {date}",
+  "@nextStepOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "allStepsDone": "All steps done.",
+  "treatmentDayTitle": "Treatment day: {disease}",
+  "@treatmentDayTitle": {
+    "placeholders": {
+      "disease": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentDayBody": "Day {day} of your treatment plan. Open PaddyGuard to see today's steps.",
+  "@treatmentDayBody": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "remindersChannel": "Reminders",
+  "weatherTitle": "Weather",
+  "weatherNearYou": "Near you",
+  "weatherDistrict": "Anuradhapura",
+  "weatherUpdated": "updated {time}",
+  "@weatherUpdated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherLoading": "Getting the forecast…",
+  "weatherOffline": "The forecast needs internet. It will update when you are online.",
+  "weatherSaved": "No internet: showing the last saved forecast.",
+  "weatherCredit": "Weather data: Open-Meteo.com (CC BY 4.0)",
+  "weatherRiskHigh": "Wet, humid days are forecast: these diseases spread faster. Check your field more often.",
+  "tomorrow": "Tomorrow",
+  "refresh": "Refresh",
+  "wxClear": "Sunny",
+  "wxPartlyCloudy": "Some cloud",
+  "wxCloudy": "Cloudy",
+  "wxFog": "Fog",
+  "wxDrizzle": "Drizzle",
+  "wxRain": "Rain",
+  "wxHeavyRain": "Heavy rain",
+  "wxThunder": "Thunderstorm",
+  "connectGuideTitle": "How to connect the sensor",
+  "connectStep1": "Switch on the PaddyGuard soil sensor. Its light starts blinking.",
+  "connectStep2": "Push the probe into moist soil, about 10 cm deep.",
+  "connectStep3": "On the phone, turn on Bluetooth (and Location on older phones).",
+  "connectStep4": "Stay within 5 metres of the sensor.",
+  "connectStep5": "Tap \"Connect soil sensor\". The app finds it by itself: you do not need to pair it in the phone's Bluetooth settings.",
+  "connectTrouble": "Not found? Switch the sensor off and on, check its battery, and try again.",
+  "cropsAndDiseases": "Crops and diseases",
+  "aboutCropsIntro": "From a photo of one leaf, PaddyGuard can recognise {n} problems on {m} crops, and healthy leaves.",
+  "@aboutCropsIntro": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "aboutCropsLimit": "Other problems (for example nutrient shortage or other pests) are not recognised yet. If you are unsure, contact your Agrarian Service Centre.",
+  "canRecognise": "The app can recognise:",
+  "wasThisRight": "Was this right?",
+  "wasThisRightHint": "Your answer helps us check the app.",
+  "answerYes": "Yes",
+  "answerNo": "No",
+  "answerUnsure": "Not sure",
+  "whatCanICheck": "What can PaddyGuard check?",
+  "notRecognised": "Not recognised",
+  "notSureChip": "Not sure",
+  "closestMatch": "Closest match: {name}",
+  "@closestMatch": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notLeafTitle": "This doesn't look like a leaf",
+  "notLeafBody": "Fill the frame with one leaf, in daylight, and take the photo again.",
+  "retakePhoto": "Retake photo",
+  "analyseAnyway": "Analyse anyway",
+  "photoTooDark": "The photo is quite dark, so this result may be less reliable. Take the photo in daylight, or turn on the flash.",
+  "photoTooBright": "The photo is too bright (direct sun), so this result may be less reliable. Shade the leaf with your body and try again.",
+  "photoBlurry": "The photo is blurred, so this result may be less reliable. Hold the phone steady, tap the leaf on the screen to focus, and try again.",
+  "lightOn": "Turn light on",
+  "lightOff": "Turn light off",
+  "sprayTitle": "Spraying today",
+  "sprayGoodNow": "Good time to spray now",
+  "sprayGoodUntil": "Good until {time}",
+  "@sprayGoodUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sprayWindowToday": "Best time today: {from} – {to}",
+  "@sprayWindowToday": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "sprayWindowTomorrow": "Not today. Tomorrow {from} – {to}",
+  "@sprayWindowTomorrow": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "sprayWindowLater": "Next good time: {day} {from} – {to}",
+  "@sprayWindowLater": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "sprayNoneSoon": "No good time to spray in the next 2 days",
+  "sprayWhyRain": "Rain is expected. It would wash the spray off the leaves.",
+  "sprayWhyWind": "Too windy. The spray would blow away from the crop.",
+  "sprayWhyHot": "Too hot. The spray dries before it works, and you can get heat stress.",
+  "sprayWhyCalm": "Very still air. Spray close to the crop and walk slowly.",
+  "sprayLevelGood": "Good",
+  "sprayLevelCare": "Take care",
+  "sprayLevelNo": "Don't spray",
+  "reasonRain": "Rain",
+  "reasonRainSoon": "Rain soon",
+  "reasonWind": "Windy",
+  "reasonHot": "Hot",
+  "reasonCalm": "Still air",
+  "windKmh": "{n} km/h",
+  "@windKmh": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sprayLabelNote": "Always follow the label on the bottle. Some sprays need a longer dry time.",
+  "sprayRulesTitle": "When is it good to spray?",
+  "sprayRule1": "No rain for 4 hours after spraying",
+  "sprayRule2": "A light breeze, under 15 km/h",
+  "sprayRule3": "Morning or late afternoon, below 30 °C",
+  "hourByHour": "Hour by hour",
+  "next3Days": "Next 3 days",
+  "sprayNoHours": "Spray advice will show after the next forecast update.",
+  "seeHourly": "See every hour",
+  "moreTools": "In the field",
+  "licences": "Open-source licences",
+  "guideStep": "{n} of {total}",
+  "@guideStep": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "guideSkip": "Skip",
+  "guideNext": "Next",
+  "guideBack": "Back",
+  "guideStart": "Start using PaddyGuard",
+  "guideScanTitle": "Check a sick leaf",
+  "guideScanBody": "Take a clear photo of one leaf. In a few seconds PaddyGuard tells you the disease and what to do. It works without internet, and can read the advice aloud.",
+  "guideTreatTitle": "Follow a treatment plan",
+  "guideTreatBody": "Start a plan from the result. Tick each step as you do it, see your progress, and get a reminder on the next treatment day.",
+  "guideWeatherTitle": "Know when to spray",
+  "guideWeatherBody": "The weather card shows the best hours to spray today, and warns you about rain and strong wind so the spray is not wasted.",
+  "guideSeasonTitle": "Plan your season",
+  "guideSeasonBody": "Enter your planting date. PaddyGuard shows your crop's stage each week and which diseases to watch for.",
+  "guideSoilTitle": "Check your soil",
+  "guideSoilBody": "Connect the PaddyGuard soil sensor by Bluetooth to see moisture, pH and temperature, with simple advice.",
+  "guideHelpTitle": "Find help nearby",
+  "guideHelpBody": "See the nearest Agrarian Service Centre on the map, with directions and a phone number to call an officer.",
+  "showGuide": "Show the app guide again",
+  "privacyTitle": "Privacy and terms",
+  "privacyIntro": "PaddyGuard has no account, no advertising and no tracking. Leaf photos are checked on your phone.",
+  "privacyOnPhoneTitle": "Stays on your phone",
+  "privacyOnPhone1": "Your leaf photos and check history",
+  "privacyOnPhone2": "Treatment plans, planting date and soil readings",
+  "privacyOnPhone3": "All of it is deleted when you uninstall the app",
+  "privacyInternetTitle": "Sent over the internet",
+  "privacyInternet1": "Weather: your area, rounded to about 10 km, is sent to Open-Meteo to get the forecast.",
+  "privacyInternet2": "Map: the map squares you look at are loaded from OpenStreetMap.",
+  "termsTitle": "Terms of use",
+  "terms1": "PaddyGuard gives guidance, not a final diagnosis. It can be wrong.",
+  "terms2": "Before using any chemical, check with your Agrarian Service Centre and follow the label.",
+  "terms3": "Weather advice comes from a forecast. Check the sky and wind in your field before spraying.",
+  "readFullPolicy": "Read the full privacy policy",
+  "deleteHistoryTitle": "Delete my check history",
+  "deleteHistoryBody": "All saved checks and their photos will be removed from this phone. This cannot be undone.",
+  "deleteAction": "Delete",
+  "deleteHistoryDone": "Check history deleted"
+}
